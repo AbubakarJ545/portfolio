@@ -9,6 +9,7 @@ export default function Skills() {
     "React",
     "Next.js",
     "TypeScript",
+    "Django REST Framework",
     "Postman",
     "Functional Components",
     "Class Components",

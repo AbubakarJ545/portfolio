@@ -14,7 +14,7 @@ export default function Projects() {
     "Tailwind-CSS",
     "OpenWeatherMap-AP",
   ];
-  const buttons2 = ["React.js", "React-Router-DOM", "HTML5", "CSS3"];
+  const buttons2 = ["React.js", "HTML5", "CSS3", "Django REST Framework"];
 
   return (
     <div
@@ -116,21 +116,27 @@ export default function Projects() {
 
         {/* Third Card */}
         <div className="card bg-white dark:bg-gray-800 w-full sm:w-[22rem] shadow-md flex flex-col rounded-2xl transition-colors duration-300">
+        <a
+            href="https://tradeserve.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
           <figure className="relative h-48 overflow-hidden group">
             <img
-              src="/Untitled3.png"
+              src="/image.png" 
               alt="Project"
               className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-t-2xl"></div>
           </figure>
+          </a>
           <div className="card-body flex-1 flex flex-col items-center p-4 text-center">
             <div>
               <h2 className="card-title justify-center font-extrabold text-gray-800 dark:text-white">
-                CRUD Application
+                Trade Serve - Service Business Management Platform
               </h2>
               <p className="mt-2 text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
-                React.js
+                React.js & Django REST Framework
               </p>
             </div>
             <div className="card-actions justify-end mt-4">

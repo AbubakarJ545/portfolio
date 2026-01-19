@@ -18,8 +18,37 @@ export default function ExperienceCard() {
       <div className="relative w-full max-w-3xl">
         {/* Timeline line */}
         <div className="absolute left-4 top-0 h-full border-l-4 border-blue-100 dark:border-blue-900"></div>
+        <div className="ml-10 bg-white dark:bg-gray-800 shadow-xl rounded-2xl p-6 relative transition-colors duration-300">
+          <div className="absolute -left-5 top-6 bg-blue-500 rounded-full w-8 h-8 flex items-center justify-center shadow-md">
+            <Briefcase size={18} className="text-white" />
+          </div>
 
-        {/* Experience Card 1 */}
+          <h3 className="text-xl font-semibold text-blue-600 dark:text-blue-400">
+            Full Stack Developer
+          </h3>
+          <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400 mt-2 text-sm">
+            <Building2 size={16} />
+            <span>Developify Solutions (Shopify Experts Agency)</span>
+          </div>
+          <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400 text-sm mt-1">
+            <Calendar size={16} />
+            <span>August 2025 – Present</span>
+            
+          </div>
+
+          <div className="mt-4">
+            <p className="font-semibold mb-2">Key Responsibilities:</p>
+            <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+              <li>
+              Developed scalable and responsive web applications utilizing modern technologies such as MongoDB, Express.js, React.js, and Node.js. Skilled in RESTful API development, database design, and intuitive UI implementation.
+              </li>
+              <li>Currently contributing to the development of a comprehensive field service management platform featuring a React.js frontend and a Django REST Framework backend with MySQL.</li>
+              <li>The platform includes functionalities like client scheduling, invoicing, real-time job tracking, and role-based authentication to optimize business operations and workflow automation.</li>
+              
+            </ul>
+          </div>
+        </div>
+        {/* Experience Card 2 */}
         <div className="ml-10 bg-white dark:bg-gray-800 shadow-xl rounded-2xl p-6 relative transition-colors duration-300">
           <div className="absolute -left-5 top-6 bg-blue-500 rounded-full w-8 h-8 flex items-center justify-center shadow-md">
             <Briefcase size={18} className="text-white" />
