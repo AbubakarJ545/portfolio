@@ -5,6 +5,7 @@ export default function Skills() {
     "HTML",
     "CSS",
     "JavaScript",
+
     "Tailwind",
     "React",
     "Next.js",
